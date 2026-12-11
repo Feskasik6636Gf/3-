@@ -1,0 +1,39 @@
+name: Render Strongman
+on:
+  workflow_dispatch:
+    inputs:
+      width:  { description: 'Ширина видео', default: '1280' }
+      height: { description: 'Высота видео', default: '720' }
+      fps:    { description: 'FPS', default: '24' }
+  push:
+    paths: ['strongman/**', '.github/workflows/render-strongman.yml']
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: strongman } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: strongman/package-lock.json }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-pil
+      - run: npm ci
+      - run: npm install --no-save playwright@1.50.1 && npx playwright install --with-deps chromium
+      - name: Сверка с референсами (кадр к кадру)
+        run: |
+          node tools/render.mjs tools/shots_ref.json out/ref_run
+          python3 tools/compare.py out/ref_run refs out/compare
+      - name: Наборы поз, эмоций, ходьбы, визем
+        run: |
+          node tools/make_sheets.mjs
+          node tools/render.mjs tools/shots_sheets.json out/sheets
+          python3 tools/montage.py
+      - name: Демо-ролик (ходьба, жесты, липсинк)
+        run: node tools/render_video.mjs out/demo.mp4 ${{ github.event.inputs.width || 1280 }} ${{ github.event.inputs.height || 720 }} ${{ github.event.inputs.fps || 24 }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: strongman-render
+          path: |
+            strongman/out/demo.mp4
+            strongman/out/compare/*.png
+            strongman/out/sheet_*.png

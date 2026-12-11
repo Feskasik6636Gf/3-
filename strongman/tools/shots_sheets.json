@@ -1,0 +1,1509 @@
+[
+ {
+  "name": "pose_idle",
+  "w": 420,
+  "h": 560,
+  "cam": {
+   "pos": [
+    0,
+    1,
+    5.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "neutral",
+   "t": 0.2,
+   "blink": false
+  },
+  "pixelRatio": 1
+ },
+ {
+  "name": "pose_stern",
+  "w": 420,
+  "h": 560,
+  "cam": {
+   "pos": [
+    0,
+    1,
+    5.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "stern",
+   "emotion": "neutral",
+   "t": 0.2,
+   "blink": false
+  },
+  "pixelRatio": 1
+ },
+ {
+  "name": "pose_armsWide",
+  "w": 420,
+  "h": 560,
+  "cam": {
+   "pos": [
+    0,
+    1,
+    5.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "armsWide",
+   "emotion": "shout",
+   "t": 0.2,
+   "blink": false
+  },
+  "pixelRatio": 1
+ },
+ {
+  "name": "pose_flex",
+  "w": 420,
+  "h": 560,
+  "cam": {
+   "pos": [
+    0,
+    1,
+    5.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "flex",
+   "emotion": "shout",
+   "t": 0.2,
+   "blink": false
+  },
+  "pixelRatio": 1
+ },
+ {
+  "name": "pose_fistsChest",
+  "w": 420,
+  "h": 560,
+  "cam": {
+   "pos": [
+    0,
+    1,
+    5.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "fistsChest",
+   "emotion": "neutral",
+   "t": 0.2,
+   "blink": false
+  },
+  "pixelRatio": 1
+ },
+ {
+  "name": "pose_clasped",
+  "w": 420,
+  "h": 560,
+  "cam": {
+   "pos": [
+    0,
+    1,
+    5.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "clasped",
+   "emotion": "neutral",
+   "t": 0.2,
+   "blink": false
+  },
+  "pixelRatio": 1
+ },
+ {
+  "name": "pose_stretch",
+  "w": 420,
+  "h": 560,
+  "cam": {
+   "pos": [
+    0,
+    1,
+    5.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "stretch",
+   "emotion": "neutral",
+   "t": 0.2,
+   "blink": false
+  },
+  "pixelRatio": 1
+ },
+ {
+  "name": "pose_bowLean",
+  "w": 420,
+  "h": 560,
+  "cam": {
+   "pos": [
+    0,
+    1,
+    5.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "bowLean",
+   "emotion": "grit",
+   "t": 0.2,
+   "blink": false
+  },
+  "pixelRatio": 1
+ },
+ {
+  "name": "pose_crouch",
+  "w": 420,
+  "h": 560,
+  "cam": {
+   "pos": [
+    0,
+    1,
+    5.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "crouch",
+   "emotion": "grit",
+   "t": 0.2,
+   "blink": false
+  },
+  "pixelRatio": 1
+ },
+ {
+  "name": "pose_lift",
+  "w": 420,
+  "h": 560,
+  "cam": {
+   "pos": [
+    0,
+    1,
+    5.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "lift",
+   "emotion": "neutral",
+   "t": 0.2,
+   "blink": false
+  },
+  "pixelRatio": 1
+ },
+ {
+  "name": "pose_hipsHands",
+  "w": 420,
+  "h": 560,
+  "cam": {
+   "pos": [
+    0,
+    1,
+    5.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "hipsHands",
+   "emotion": "neutral",
+   "t": 0.2,
+   "blink": false
+  },
+  "pixelRatio": 1
+ },
+ {
+  "name": "pose_point",
+  "w": 420,
+  "h": 560,
+  "cam": {
+   "pos": [
+    0,
+    1,
+    5.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "point",
+   "emotion": "neutral",
+   "t": 0.2,
+   "blink": false
+  },
+  "pixelRatio": 1
+ },
+ {
+  "name": "pose_shrug",
+  "w": 420,
+  "h": 560,
+  "cam": {
+   "pos": [
+    0,
+    1,
+    5.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "shrug",
+   "emotion": "neutral",
+   "t": 0.2,
+   "blink": false
+  },
+  "pixelRatio": 1
+ },
+ {
+  "name": "emo_neutral",
+  "w": 420,
+  "h": 420,
+  "cam": {
+   "pos": [
+    0.05,
+    1.67,
+    1
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "neutral",
+   "look": {
+    "yaw": 8,
+    "pitch": 0
+   },
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "emo_stern",
+  "w": 420,
+  "h": 420,
+  "cam": {
+   "pos": [
+    0.05,
+    1.67,
+    1
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "stern",
+   "look": {
+    "yaw": 8,
+    "pitch": 0
+   },
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "emo_laugh",
+  "w": 420,
+  "h": 420,
+  "cam": {
+   "pos": [
+    0.05,
+    1.67,
+    1
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "laugh",
+   "look": {
+    "yaw": 8,
+    "pitch": 0
+   },
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "emo_shout",
+  "w": 420,
+  "h": 420,
+  "cam": {
+   "pos": [
+    0.05,
+    1.67,
+    1
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "shout",
+   "look": {
+    "yaw": 8,
+    "pitch": 0
+   },
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "emo_grit",
+  "w": 420,
+  "h": 420,
+  "cam": {
+   "pos": [
+    0.05,
+    1.67,
+    1
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "grit",
+   "look": {
+    "yaw": 8,
+    "pitch": 0
+   },
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "emo_smug",
+  "w": 420,
+  "h": 420,
+  "cam": {
+   "pos": [
+    0.05,
+    1.67,
+    1
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "smug",
+   "look": {
+    "yaw": 8,
+    "pitch": 0
+   },
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "emo_joy",
+  "w": 420,
+  "h": 420,
+  "cam": {
+   "pos": [
+    0.05,
+    1.67,
+    1
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "joy",
+   "look": {
+    "yaw": 8,
+    "pitch": 0
+   },
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "emo_surprise",
+  "w": 420,
+  "h": 420,
+  "cam": {
+   "pos": [
+    0.05,
+    1.67,
+    1
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "surprise",
+   "look": {
+    "yaw": 8,
+    "pitch": 0
+   },
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "emo_sad",
+  "w": 420,
+  "h": 420,
+  "cam": {
+   "pos": [
+    0.05,
+    1.67,
+    1
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "sad",
+   "look": {
+    "yaw": 8,
+    "pitch": 0
+   },
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "emo_angry",
+  "w": 420,
+  "h": 420,
+  "cam": {
+   "pos": [
+    0.05,
+    1.67,
+    1
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "angry",
+   "look": {
+    "yaw": 8,
+    "pitch": 0
+   },
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "emo_worry",
+  "w": 420,
+  "h": 420,
+  "cam": {
+   "pos": [
+    0.05,
+    1.67,
+    1
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "worry",
+   "look": {
+    "yaw": 8,
+    "pitch": 0
+   },
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "emo_tired",
+  "w": 420,
+  "h": 420,
+  "cam": {
+   "pos": [
+    0.05,
+    1.67,
+    1
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "tired",
+   "look": {
+    "yaw": 8,
+    "pitch": 0
+   },
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "emo_sideEye",
+  "w": 420,
+  "h": 420,
+  "cam": {
+   "pos": [
+    0.05,
+    1.67,
+    1
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "sideEye",
+   "look": {
+    "yaw": 8,
+    "pitch": 0
+   },
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "walk_0",
+  "w": 300,
+  "h": 560,
+  "cam": {
+   "pos": [
+    3.2,
+    1,
+    3.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "walk": {
+    "speed": 0.35,
+    "phase": 0
+   },
+   "emotion": "stern",
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "walk_1",
+  "w": 300,
+  "h": 560,
+  "cam": {
+   "pos": [
+    3.2,
+    1,
+    3.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "walk": {
+    "speed": 0.35,
+    "phase": 0.125
+   },
+   "emotion": "stern",
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "walk_2",
+  "w": 300,
+  "h": 560,
+  "cam": {
+   "pos": [
+    3.2,
+    1,
+    3.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "walk": {
+    "speed": 0.35,
+    "phase": 0.25
+   },
+   "emotion": "stern",
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "walk_3",
+  "w": 300,
+  "h": 560,
+  "cam": {
+   "pos": [
+    3.2,
+    1,
+    3.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "walk": {
+    "speed": 0.35,
+    "phase": 0.375
+   },
+   "emotion": "stern",
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "walk_4",
+  "w": 300,
+  "h": 560,
+  "cam": {
+   "pos": [
+    3.2,
+    1,
+    3.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "walk": {
+    "speed": 0.35,
+    "phase": 0.5
+   },
+   "emotion": "stern",
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "walk_5",
+  "w": 300,
+  "h": 560,
+  "cam": {
+   "pos": [
+    3.2,
+    1,
+    3.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "walk": {
+    "speed": 0.35,
+    "phase": 0.625
+   },
+   "emotion": "stern",
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "walk_6",
+  "w": 300,
+  "h": 560,
+  "cam": {
+   "pos": [
+    3.2,
+    1,
+    3.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "walk": {
+    "speed": 0.35,
+    "phase": 0.75
+   },
+   "emotion": "stern",
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "walk_7",
+  "w": 300,
+  "h": 560,
+  "cam": {
+   "pos": [
+    3.2,
+    1,
+    3.2
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "walk": {
+    "speed": 0.35,
+    "phase": 0.875
+   },
+   "emotion": "stern",
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "run_0",
+  "w": 300,
+  "h": 560,
+  "cam": {
+   "pos": [
+    3.4,
+    1,
+    3
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "fistsChest",
+   "walk": {
+    "speed": 1,
+    "phase": 0
+   },
+   "emotion": "grit",
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "run_1",
+  "w": 300,
+  "h": 560,
+  "cam": {
+   "pos": [
+    3.4,
+    1,
+    3
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "fistsChest",
+   "walk": {
+    "speed": 1,
+    "phase": 0.125
+   },
+   "emotion": "grit",
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "run_2",
+  "w": 300,
+  "h": 560,
+  "cam": {
+   "pos": [
+    3.4,
+    1,
+    3
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "fistsChest",
+   "walk": {
+    "speed": 1,
+    "phase": 0.25
+   },
+   "emotion": "grit",
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "run_3",
+  "w": 300,
+  "h": 560,
+  "cam": {
+   "pos": [
+    3.4,
+    1,
+    3
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "fistsChest",
+   "walk": {
+    "speed": 1,
+    "phase": 0.375
+   },
+   "emotion": "grit",
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "run_4",
+  "w": 300,
+  "h": 560,
+  "cam": {
+   "pos": [
+    3.4,
+    1,
+    3
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "fistsChest",
+   "walk": {
+    "speed": 1,
+    "phase": 0.5
+   },
+   "emotion": "grit",
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "run_5",
+  "w": 300,
+  "h": 560,
+  "cam": {
+   "pos": [
+    3.4,
+    1,
+    3
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "fistsChest",
+   "walk": {
+    "speed": 1,
+    "phase": 0.625
+   },
+   "emotion": "grit",
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "run_6",
+  "w": 300,
+  "h": 560,
+  "cam": {
+   "pos": [
+    3.4,
+    1,
+    3
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "fistsChest",
+   "walk": {
+    "speed": 1,
+    "phase": 0.75
+   },
+   "emotion": "grit",
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "run_7",
+  "w": 300,
+  "h": 560,
+  "cam": {
+   "pos": [
+    3.4,
+    1,
+    3
+   ],
+   "look": [
+    0,
+    0.95,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "fistsChest",
+   "walk": {
+    "speed": 1,
+    "phase": 0.875
+   },
+   "emotion": "grit",
+   "t": 0.2,
+   "blink": false
+  }
+ },
+ {
+  "name": "vis_X",
+  "w": 300,
+  "h": 300,
+  "cam": {
+   "pos": [
+    0,
+    1.67,
+    0.9
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "neutral",
+   "t": 0.2,
+   "blink": false,
+   "speech": {
+    "track": [
+     {
+      "t": 0,
+      "v": "X"
+     },
+     {
+      "t": 1,
+      "v": "X"
+     }
+    ],
+    "t": 0.5
+   }
+  }
+ },
+ {
+  "name": "vis_A",
+  "w": 300,
+  "h": 300,
+  "cam": {
+   "pos": [
+    0,
+    1.67,
+    0.9
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "neutral",
+   "t": 0.2,
+   "blink": false,
+   "speech": {
+    "track": [
+     {
+      "t": 0,
+      "v": "A"
+     },
+     {
+      "t": 1,
+      "v": "A"
+     }
+    ],
+    "t": 0.5
+   }
+  }
+ },
+ {
+  "name": "vis_E",
+  "w": 300,
+  "h": 300,
+  "cam": {
+   "pos": [
+    0,
+    1.67,
+    0.9
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "neutral",
+   "t": 0.2,
+   "blink": false,
+   "speech": {
+    "track": [
+     {
+      "t": 0,
+      "v": "E"
+     },
+     {
+      "t": 1,
+      "v": "E"
+     }
+    ],
+    "t": 0.5
+   }
+  }
+ },
+ {
+  "name": "vis_I",
+  "w": 300,
+  "h": 300,
+  "cam": {
+   "pos": [
+    0,
+    1.67,
+    0.9
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "neutral",
+   "t": 0.2,
+   "blink": false,
+   "speech": {
+    "track": [
+     {
+      "t": 0,
+      "v": "I"
+     },
+     {
+      "t": 1,
+      "v": "I"
+     }
+    ],
+    "t": 0.5
+   }
+  }
+ },
+ {
+  "name": "vis_O",
+  "w": 300,
+  "h": 300,
+  "cam": {
+   "pos": [
+    0,
+    1.67,
+    0.9
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "neutral",
+   "t": 0.2,
+   "blink": false,
+   "speech": {
+    "track": [
+     {
+      "t": 0,
+      "v": "O"
+     },
+     {
+      "t": 1,
+      "v": "O"
+     }
+    ],
+    "t": 0.5
+   }
+  }
+ },
+ {
+  "name": "vis_U",
+  "w": 300,
+  "h": 300,
+  "cam": {
+   "pos": [
+    0,
+    1.67,
+    0.9
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "neutral",
+   "t": 0.2,
+   "blink": false,
+   "speech": {
+    "track": [
+     {
+      "t": 0,
+      "v": "U"
+     },
+     {
+      "t": 1,
+      "v": "U"
+     }
+    ],
+    "t": 0.5
+   }
+  }
+ },
+ {
+  "name": "vis_M",
+  "w": 300,
+  "h": 300,
+  "cam": {
+   "pos": [
+    0,
+    1.67,
+    0.9
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "neutral",
+   "t": 0.2,
+   "blink": false,
+   "speech": {
+    "track": [
+     {
+      "t": 0,
+      "v": "M"
+     },
+     {
+      "t": 1,
+      "v": "M"
+     }
+    ],
+    "t": 0.5
+   }
+  }
+ },
+ {
+  "name": "vis_F",
+  "w": 300,
+  "h": 300,
+  "cam": {
+   "pos": [
+    0,
+    1.67,
+    0.9
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "neutral",
+   "t": 0.2,
+   "blink": false,
+   "speech": {
+    "track": [
+     {
+      "t": 0,
+      "v": "F"
+     },
+     {
+      "t": 1,
+      "v": "F"
+     }
+    ],
+    "t": 0.5
+   }
+  }
+ },
+ {
+  "name": "vis_L",
+  "w": 300,
+  "h": 300,
+  "cam": {
+   "pos": [
+    0,
+    1.67,
+    0.9
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "neutral",
+   "t": 0.2,
+   "blink": false,
+   "speech": {
+    "track": [
+     {
+      "t": 0,
+      "v": "L"
+     },
+     {
+      "t": 1,
+      "v": "L"
+     }
+    ],
+    "t": 0.5
+   }
+  }
+ },
+ {
+  "name": "vis_S",
+  "w": 300,
+  "h": 300,
+  "cam": {
+   "pos": [
+    0,
+    1.67,
+    0.9
+   ],
+   "look": [
+    0,
+    1.66,
+    0
+   ],
+   "fov": 30
+  },
+  "state": {
+   "pose": "idle",
+   "emotion": "neutral",
+   "t": 0.2,
+   "blink": false,
+   "speech": {
+    "track": [
+     {
+      "t": 0,
+      "v": "S"
+     },
+     {
+      "t": 1,
+      "v": "S"
+     }
+    ],
+    "t": 0.5
+   }
+  }
+ }
+]

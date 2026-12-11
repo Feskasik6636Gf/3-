@@ -1,0 +1,7 @@
+node_modules/
+out/frames_*/
+out/test/
+out/ref_run/
+out/sheets/
+out/demo_contact.png
+out/compare/[0-9]*.png

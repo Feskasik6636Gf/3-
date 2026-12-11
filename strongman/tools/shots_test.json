@@ -1,0 +1,4 @@
+[
+ {"name":"t_front","w":650,"h":900,"cam":{"pos":[0,1.15,5.2],"look":[0,1.1,0],"fov":30},"state":{"pose":"stern","emotion":"stern","t":0.3}},
+ {"name":"t_face","w":650,"h":780,"cam":{"pos":[0,1.78,1.15],"look":[0,1.76,0],"fov":30},"state":{"pose":"idle","emotion":"laugh","t":0.3}}
+]
