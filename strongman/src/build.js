@@ -6,7 +6,7 @@ import { paintFace, DEFAULT_FACE, FACE_W, FACE_H, FACE_HALF_W, FACE_HALF_H } fro
 
 // Размеры (м). Рост ≈ 1.92. Лево персонажа = +X, лицо смотрит в +Z.
 export const DIM = {
-  hipsY: 0.90, chestY: 0.07, neckY: 0.50, headY: 0.075, shoulderX: 0.345, shoulderY: 0.385,
+  hipsY: 0.90, chestY: 0.07, neckY: 0.50, headY: 0.075, shoulderX: 0.29, shoulderY: 0.31,
   upperArm: 0.30, foreArm: 0.27, thigh: 0.41, shin: 0.40, hipX: 0.125,
   head: { rx: 0.092, ry: 0.140, rz: 0.108, k: 0.62 },
 };
@@ -20,8 +20,8 @@ const SK = {
   torso: /* glsl */`
     vec4 surface(vec3 p, vec3 n, vec2 uv){
       float ax = abs(p.x); float blue = 1.0; float mul = 1.0;
-      if(p.z > 0.0){ if(p.y > 0.19 + 8.0*ax*ax) blue = 0.0; if(ax > 0.34 && p.y > 0.10) blue = 0.0; }
-      else { float inner = 0.0; if(p.y > 0.27 + 16.0*ax*ax) blue = 0.0; float outer = 0.34 - max(0.0,p.y-0.14)*0.62; if(ax > outer && p.y>0.09) blue = 0.0; }
+      if(p.z > 0.0){ if(p.y > 0.19 + 10.0*ax*ax) blue = 0.0; if(ax > 0.30 - max(0.0,p.y-0.15)*0.32 && p.y > 0.10) blue = 0.0; }
+      else { float inner = 0.0; if(p.y > 0.27 + 16.0*ax*ax) blue = 0.0; float outer = 0.30 - max(0.0,p.y-0.15)*0.32; if(ax > outer && p.y>0.09) blue = 0.0; }
       g_m2 = blue;
       // линии под грудью и пресс
       if(blue < 0.5 && p.z>0.0){ float c = abs(p.y - (0.30 - 2.2*ax*ax*0.0 - 0.0) - 0.0); float L = abs(p.y-(0.22+0.5*ax) ); if(L<0.004 && ax>0.02 && ax<0.26) mul=0.78; if(ax<0.004 && p.y>0.10 && p.y<0.36) mul=0.8; }
@@ -33,7 +33,7 @@ const SK = {
       float mul=1.0;
       // мышечная линия трицепса/дельты
       float l = abs(p.x*0.0 + p.z - (0.012 + 0.0*p.y)); 
-      if(p.y<-0.06 && p.y>-0.22 && l<0.003 && p.x<0.0) mul=0.8;
+      if(p.y<-0.04 && p.y>-0.24 && l<0.004 && p.x<0.0) mul=0.62;
       // веснушки/мел-точки
       float d = vn(p.xy*90.0+p.z*70.0);
       if(d>0.93 && p.y<-0.05 && p.y>-0.24) { g_m2=1.0; }
@@ -118,8 +118,8 @@ export function buildStrongman() {
   const chest = B('chest', spine, 0, DIM.chestY, 0);
   const torso = toonMesh(loft([
     { y: -0.07, a: 0.198, b: 0.150 }, { y: 0.05, a: 0.212, b: 0.158 }, { y: 0.14, a: 0.275, b: 0.184 },
-    { y: 0.25, a: 0.352, b: 0.212 }, { y: 0.34, a: 0.372, b: 0.214 }, { y: 0.40, a: 0.352, b: 0.198 },
-    { y: 0.44, a: 0.27, b: 0.16 }, { y: 0.47, a: 0.18, b: 0.13 }, { y: 0.49, a: 0.11, b: 0.10 }, { y: 0.51, a: 0.07, b: 0.07 },
+    { y: 0.24, a: 0.318, b: 0.204 }, { y: 0.32, a: 0.345, b: 0.210 }, { y: 0.37, a: 0.335, b: 0.200 },
+    { y: 0.41, a: 0.285, b: 0.182 }, { y: 0.45, a: 0.21, b: 0.150 }, { y: 0.48, a: 0.135, b: 0.112 }, { y: 0.505, a: 0.075, b: 0.075 },
   ], 56), mat(C.skin, C.skinShade, C.skinDeep, SK.torso, { base2: C.singlet, shade2: C.singletShade, deep2: '#14224F' }), { outline: 1.0 });
   mats.torso = torso.material; add(chest, torso);
 
@@ -183,7 +183,7 @@ export function buildStrongman() {
     const s = side === 'L' ? 1 : -1;
     const sh = B('sh' + side, chest, s * DIM.shoulderX, DIM.shoulderY, 0);
     sh.scale.x = s;
-    const delt = toonMesh(superEllipsoid(0.118, 0.112, 0.112, 0.8), skinM(), { outline: 1 }); add(sh, delt, -0.005, -0.02, 0);
+    const delt = toonMesh(superEllipsoid(0.100, 0.105, 0.100, 0.85), skinM(), { outline: 1 }); add(sh, delt, -0.005, -0.02, 0);
     const ua = B('ua' + side, sh, 0, 0, 0);
     add(ua, toonMesh(loft([
       { y: 0.06, a: 0.104, b: 0.100 }, { y: -0.05, a: 0.116, b: 0.108 }, { y: -0.14, a: 0.106, b: 0.098 }, { y: -0.22, a: 0.086, b: 0.082 }, { y: -0.30, a: 0.070, b: 0.068 },
